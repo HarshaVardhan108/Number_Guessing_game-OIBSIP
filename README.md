@@ -33,3 +33,5 @@ This is a simple console-based Java project where the user tries to guess a rand
 - Score 5: Guessed in ≤ 2 attempts.
 - Score 2: Guessed in ≤ 5 attempts.
 - Score 0: More than 5 attempts.
+
+URL: https://roadmap.sh/projects/number-guessing-game
